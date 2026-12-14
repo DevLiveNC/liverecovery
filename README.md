@@ -17,7 +17,7 @@ http://localhost:8080 adresini açın. Sadece derlemek için `npm run build` yet
 
 1. Yeni fotoğrafları `public/assets/` içine alın. WebP, AVIF, JPEG ve PNG desteklenir. Dosya adında boşluk veya Türkçe karakter kullanmayın. Öneri: dikey, en az 500 × 1000 piksel.
 2. `site.json` içindeki `panels` dizisinde soldan sağa ilgili `file`, `alt` ve `position` değerini güncelleyin. Örnek: `{"file":"vinc-yeni.webp","alt":"Vinç halatı","position":[50,75]}`. İlki yatay, ikincisi dikey yüzde kadrajıdır; 0 baş, 50 orta, 100 son demektir. CSS eğimli maskeyi ve yeşil geçişi otomatik uygular. Dosyaları logoyla veya çekiciyle birleştirmeyin.
-3. Üstteki çekici ayrı bir şeffaf WebP olmalıdır. `truck` ve `logo` kaynakları ayrı tutulur. Galeri kayıtlarındaki dosya adları bağımsızdır. Afiş ve galeri aynı adlı resmi kullanıyorsa dosyayı doğrudan değiştirmek her iki yerdeki görünümü de günceller. Yalnızca birinde değiştirmek için yeni dosya adı kullanın.
+3. Üstteki çekici ayrı bir şeffaf WebP olmalıdır. `truck` ve alfa kanallı PNG `logo` kaynakları ayrı tutulur. `public/truck-wordmark.svg`, mevcut çekici açısına göre ayarlanmış kapı yazısıdır; çekici fotoğrafı değişirse konumunu yeniden ayarlayın. Galeri kayıtlarındaki dosya adları bağımsızdır. Afiş ve galeri aynı adlı resmi kullanıyorsa dosyayı doğrudan değiştirmek her iki yerdeki görünümü de günceller. Yalnızca birinde değiştirmek için yeni dosya adı kullanın.
 4. `npm test` sonrası dar ve geniş ekranda kadrajı teyit edin.
 
 ## Yayın kontrolü

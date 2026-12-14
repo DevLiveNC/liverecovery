@@ -5,7 +5,7 @@
   "whatsapp": "0533 823 78 04",
   "message": "Merhaba Müjde Recovery, çekiciye ihtiyacım var. Konumumu ve aracın fotoğrafını paylaşacağım.",
   "location": "Hamitköy, Lefkoşa",
-  "logo": "logo.webp",
+  "logo": "logo.png",
   "truck": "cekici.webp",
   "panels": [
     { "file": "panel-vinc.webp", "position": [50, 95], "alt": "Çekicinin vinç halatı ve kancası" },
