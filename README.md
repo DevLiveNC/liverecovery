@@ -26,3 +26,7 @@ http://localhost:8080 adresini açın. Sadece derlemek için `npm run build` yet
 - Gerçek saha fotoğrafları, açıklamaları ve yayımlama izinleri geldikten sonra `work.items` bölümüne ekleyin. Gerekli plakaları ve kişisel bilgileri gizleyin. Tüm kayıtlar gerçek iş olduğunda `work.illustrative` değerini `false` yapın. Üstteki araç temsili olduğundan filo açıklaması ayrıca korunur.
 - `preview: true` ile sayfa indekslenmeme talebi gönderir; bu erişim kısıtlaması değildir. Onaydan sonra yayına alınacak sürümde `false` yapın.
 - Kaynaklar: [Görseller ve işletme bilgileri](GORSELLER.md). Yerel yazı tipleri Barlow Condensed, Space Grotesk ve Manrope’un Türkçe destekli WOFF alt kümeleridir; OFL lisansları `public/fonts/` içindedir.
+
+## V3 tasarım ön izlemesi
+
+Bu dal yalnızca ön izlemedir. Masaüstünde çağrı ve WhatsApp bağlantıları solda, üç fotoğraflı çekici afişi sağdadır. Telefonlarda kalıcı iletişim şeridi görünür; ilk bölümün altında konum, araç bilgisi ve aracın durumu için kısa arama rehberi bulunur. Araç, kapı yazısı ve şeffaf marka logosu V2 ile aynıdır.

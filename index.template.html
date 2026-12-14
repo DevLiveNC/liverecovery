@@ -35,34 +35,52 @@
         <a href="#saha">Çalışmalarımız</a>
         <a href="#iletisim">İletişim</a>
       </nav>
-      <span class="location"><svg aria-hidden="true"><use href="#pin"/></svg>{{location}}</span>
+      <span class="location"><span class="availability-dot" aria-hidden="true"></span>7/24 yol yardım</span>
       <a class="quick-call" href="{{tel}}"><svg aria-hidden="true"><use href="#phone"/></svg>{{phone}}</a>
     </div>
   </header>
   <main id="ana">
-    <section class="hero" aria-labelledby="kimlik">
-      <p class="slogan">HIZLI. GÜVENLİ. 7/24.</p>
-      <div class="art">
-        {{panels}}
-        <div class="truck-layer truck">
-          <img class="truck-photo" src="{{truck}}" width="1340" height="583" alt="Müjde Recovery’nin yeşil platformlu çekicisi ve üzerindeki krem renkli pikap" fetchpriority="high">
-          <img class="truck-wordmark" src="./truck-wordmark.svg" width="1340" height="583" alt="" aria-hidden="true">
+    <section class="wrap hero" aria-labelledby="kimlik">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="slogan"><span aria-hidden="true"></span>Müjde Recovery <b>·</b> 7/24 yol yardım</p>
+          <h1 id="kimlik">Yolda<br class="desktop-break"> <em>kaldınız?</em></h1>
+          <p class="lead">Arıza, kaza veya araç taşıma için bizi arayın ya da konumunuzu WhatsApp’tan paylaşın.</p>
+          <div class="actions">
+            <a href="{{tel}}" class="button call"><svg aria-hidden="true"><use href="#phone"/></svg><span><small>Şimdi ara</small>{{phone}}</span></a>
+            <a href="{{wa}}" class="button secondary" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#wa"/></svg>WhatsApp</a>
+          </div>
         </div>
+        <figure class="poster">
+          <div class="art">
+            {{panels}}
+            <div class="truck-layer truck">
+              <img class="truck-photo" src="{{truck}}" width="1340" height="583" alt="Müjde Recovery’nin yeşil platformlu çekicisi ve üzerindeki krem renkli pikap" fetchpriority="high">
+              <img class="truck-wordmark" src="./truck-wordmark.svg" width="1340" height="583" alt="" aria-hidden="true">
+            </div>
+          </div>
+          <figcaption class="poster-caption"><svg aria-hidden="true"><use href="#pin"/></svg>{{location}}</figcaption>
+        </figure>
       </div>
-      <h1 id="kimlik">{{brand}}</h1>
-      <p class="service">OTO KURTARMA &amp; YOL YARDIM</p>
-      <div class="divider" aria-hidden="true"><svg><use href="#tow"/></svg></div>
-      <div class="actions">
-        <a href="{{tel}}" class="button call"><svg aria-hidden="true"><use href="#phone"/></svg>Hemen ara</a>
-        <a href="{{wa}}" class="button write" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#wa"/></svg>WhatsApp’tan yaz</a>
-      </div>
-      <p class="mobile-location"><svg aria-hidden="true"><use href="#pin"/></svg>{{location}}</p>
       <ul class="qualities" aria-label="Hizmetler">
         <li><svg aria-hidden="true"><use href="#clock"/></svg><span>7/24 hizmet</span></li>
         <li><svg aria-hidden="true"><use href="#road"/></svg><span>Yol yardımı</span></li>
         <li><svg aria-hidden="true"><use href="#tow"/></svg><span>Araç taşıma</span></li>
         <li><svg aria-hidden="true"><use href="#shield"/></svg><span>Kaza sonrası kurtarma</span></li>
       </ul>
+    </section>
+    <section class="dial-guide" aria-labelledby="hazirlik-title">
+      <div class="wrap guide-grid">
+        <div>
+          <p class="guide-kicker">Yardım talebi</p>
+          <h2 id="hazirlik-title">Ararken ne söylemeliyim?</h2>
+        </div>
+        <ol class="guide-steps">
+          <li><span aria-hidden="true">01</span><div><h3>Konumunuz</h3><p>Harita konumu veya en yakın bilinen nokta.</p></div></li>
+          <li><span aria-hidden="true">02</span><div><h3>Araç bilgisi</h3><p>Aracın marka ve modeli.</p></div></li>
+          <li><span aria-hidden="true">03</span><div><h3>Aracın durumu</h3><p>Arıza veya kaza; araç tekerleklerinin dönüp dönmediği.</p></div></li>
+        </ol>
+      </div>
     </section>
     <section class="fleet" id="filo" aria-labelledby="filo-title">
       <div class="wrap fleet-grid">
@@ -74,9 +92,9 @@
         </div>
         <figure class="elevation">
           <div class="truck-layer">
-          <img class="truck-photo" src="{{truck}}" loading="lazy" decoding="async" width="1340" height="583" alt="Platformlu çekicinin pikap yüklü görünümü">
-          <img class="truck-wordmark" src="./truck-wordmark.svg" width="1340" height="583" alt="" aria-hidden="true" loading="lazy" decoding="async">
-        </div>
+            <img class="truck-photo" src="{{truck}}" loading="lazy" decoding="async" width="1340" height="583" alt="Platformlu çekicinin pikap yüklü görünümü">
+            <img class="truck-wordmark" src="./truck-wordmark.svg" width="1340" height="583" alt="" aria-hidden="true" loading="lazy" decoding="async">
+          </div>
           <figcaption>Temsili araç görseli</figcaption>
         </figure>
       </div>
