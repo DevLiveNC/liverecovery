@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f8f7f3">
+  <meta name="robots" content="{{robots}}">
+  <title>{{brand}} | 7/24 Oto Kurtarma ve Yol Yardım · Lefkoşa</title>
+  <meta name="description" content="{{brand}} · {{location}}. 7/24 yol yardım, oto kurtarma ve araç taşıma için {{phone}} numarasını arayın veya WhatsApp’tan yazın.">
+  <link rel="icon" type="image/svg+xml" href="./mark.svg">
+  <link rel="preload" href="{{truck}}" as="image" fetchpriority="high">
+  <link rel="preload" href="./fonts/SpaceGrotesk_700Bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="./site.css">
+  <script src="./site.js" defer></script>
+</head>
+<body id="basla">
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+    <symbol id="phone" viewBox="0 0 24 24"><path d="M5 3h3l2 5-2 2c1 2.3 3.8 5 6 6l2-2 5 2v3c0 1-1 2-2 2A17 17 0 0 1 3 5c0-1 1-2 2-2Z"/></symbol>
+    <symbol id="wa" viewBox="0 0 24 24"><path d="M3.3 17.1a10 10 0 1 1 3.6 3.6l-5 1.4Z"/><path stroke="none" fill="currentColor" d="M8.8 6.7c.5 0 .7.2.9.7l.9 2c.2.4-.2.9-1 1.7.7 1.5 2.2 2.8 3.9 3.5l1-1.2c.2-.3.5-.3.9-.2l2.2 1c.3.2.3.5.2 1-.2 1.3-1.5 2.1-3 2-3.1-.2-8-4.1-8.3-7.5-.1-1 .6-3 2.3-3Z"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M14 4h6v6M4 14v6h6M4 20 20 4"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+    <symbol id="chevron" viewBox="0 0 24 24"><path d="m8 4 8 8-8 8"/></symbol>
+    <symbol id="clock" viewBox="0 0 32 32"><path d="M7 7a13 13 0 1 1-3.7 12M3 5v7h7M16 8v9l6 3"/></symbol>
+    <symbol id="road" viewBox="0 0 32 32"><path d="M14 4 2.5 24a2.3 2.3 0 0 0 2 3.5h23a2.3 2.3 0 0 0 2-3.5L18 4a2.3 2.3 0 0 0-4 0ZM16 12v6M16 22v.3"/></symbol>
+    <symbol id="shield" viewBox="0 0 32 32"><path d="m16 2 11 4v9c0 7-6 12-11 15-5-3-11-8-11-15V6l11-4ZM10.5 16l3.5 3.5 7.5-8"/></symbol>
+    <symbol id="tow" viewBox="0 0 44 32"><path d="M2 23v-5h26V7h8l6 9v7h-5m-8 0H15m-8 0H2m26-5v5M33 8v7h8M5 18V4l18 14M5 4l13 3v3m0 0a2.8 2.8 0 1 0 2.8 2.8"/><circle cx="11" cy="23" r="4"/><circle cx="33" cy="23" r="4"/></symbol>
+  </svg>
+  <a class="skip" href="#ana">İçeriğe geç</a>
+  <header class="mast">
+    <div class="wrap head">
+      <a class="logo" href="#basla"><img src="{{logo}}" alt="{{brand}}" width="840" height="560"></a>
+      <nav aria-label="Ana menü">
+        <a href="#filo">Filomuz</a>
+        <a href="#saha">Çalışmalarımız</a>
+        <a href="#iletisim">İletişim</a>
+      </nav>
+      <span class="location"><svg aria-hidden="true"><use href="#pin"/></svg>{{location}}</span>
+      <a class="quick-call" href="{{tel}}"><svg aria-hidden="true"><use href="#phone"/></svg>{{phone}}</a>
+    </div>
+  </header>
+  <main id="ana">
+    <section class="hero" aria-labelledby="kimlik">
+      <p class="slogan">HIZLI. GÜVENLİ. 7/24.</p>
+      <div class="art">
+        {{panels}}
+        <img class="truck" src="{{truck}}" width="1340" height="583" alt="Müjde Recovery’nin yeşil platformlu çekicisi ve üzerindeki krem renkli pikap" fetchpriority="high">
+      </div>
+      <h1 id="kimlik">{{brand}}</h1>
+      <p class="service">OTO KURTARMA &amp; YOL YARDIM</p>
+      <div class="divider" aria-hidden="true"><svg><use href="#tow"/></svg></div>
+      <div class="actions">
+        <a href="{{tel}}" class="button call"><svg aria-hidden="true"><use href="#phone"/></svg>Hemen ara</a>
+        <a href="{{wa}}" class="button write" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#wa"/></svg>WhatsApp’tan yaz</a>
+      </div>
+      <p class="mobile-location"><svg aria-hidden="true"><use href="#pin"/></svg>{{location}}</p>
+      <ul class="qualities" aria-label="Hizmetler">
+        <li><svg aria-hidden="true"><use href="#clock"/></svg>7/24<br>Hizmet</li>
+        <li><svg aria-hidden="true"><use href="#road"/></svg>Yol<br>yardımı</li>
+        <li><svg aria-hidden="true"><use href="#tow"/></svg>Araç<br>taşıma</li>
+        <li><svg aria-hidden="true"><use href="#shield"/></svg>Kaza sonrası<br>kurtarma</li>
+      </ul>
+    </section>
+    <section class="fleet" id="filo" aria-labelledby="filo-title">
+      <div class="wrap fleet-grid">
+        <div class="fleet-text">
+          <p class="kicker">ARAÇ FİLOMUZ</p>
+          <h2 id="filo-title">{{fleetTitle}}</h2>
+          <p>{{fleetCopy}}</p>
+          <a class="text-link" href="{{wa}}" target="_blank" rel="noopener noreferrer">WhatsApp’tan konum paylaş <svg aria-hidden="true"><use href="#expand"/></svg></a>
+        </div>
+        <figure class="elevation">
+          <img src="{{truck}}" loading="lazy" decoding="async" width="1340" height="583" alt="Platformlu çekicinin pikap yüklü görünümü">
+          <figcaption>Temsili araç görseli</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="wrap work" id="saha" aria-labelledby="saha-title">
+      <div class="work-head"><h2 id="saha-title">{{workTitle}}</h2>{{workNote}}</div>
+      <div class="work-grid">{{work}}</div>
+    </section>
+  </main>
+  <footer id="iletisim">
+    <div class="wrap foot">
+      <div><h2>{{brand}}</h2><p>{{location}} · 7/24 yol yardım</p></div>
+      <a href="{{tel}}" class="foot-call"><svg aria-hidden="true"><use href="#phone"/></svg>{{phone}}</a>
+      <a href="{{wa}}" target="_blank" rel="noopener noreferrer" class="button call"><svg aria-hidden="true"><use href="#wa"/></svg>WhatsApp</a>
+      <a href="#basla" aria-label="Başa dön" class="up"><svg aria-hidden="true"><use href="#chevron"/></svg></a>
+    </div>
+  </footer>
+  <div class="dock" aria-label="Hızlı iletişim" role="group">
+    <a class="call" href="{{tel}}"><svg aria-hidden="true"><use href="#phone"/></svg>{{phone}}</a>
+    <a class="write" href="{{wa}}" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#wa"/></svg>WhatsApp</a>
+  </div>
+  <dialog aria-labelledby="caption" id="photo-dialog">
+    <div class="viewer">
+      <button class="dismiss" aria-label="Görseli kapat" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button>
+      <img class="full" alt="">
+      <div class="controls">
+        <button class="prev" aria-label="Önceki görsel"><svg aria-hidden="true"><use href="#chevron"/></svg></button>
+        <span id="caption" aria-live="polite"></span>
+        <button class="next" aria-label="Sonraki görsel"><svg aria-hidden="true"><use href="#chevron"/></svg></button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "name": "mujde-recovery",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "npm run build && node --test scripts/check.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

@@ -1,0 +1,27 @@
+{
+  "preview": true,
+  "brand": "Müjde Recovery",
+  "phone": "0533 823 78 04",
+  "whatsapp": "0533 823 78 04",
+  "message": "Merhaba Müjde Recovery, çekiciye ihtiyacım var. Konumumu ve aracın fotoğrafını paylaşacağım.",
+  "location": "Hamitköy, Lefkoşa",
+  "logo": "logo.webp",
+  "truck": "cekici.webp",
+  "panels": [
+    { "file": "panel-vinc.webp", "position": [50, 95], "alt": "Çekicinin vinç halatı ve kancası" },
+    { "file": "panel-yukleme.webp", "position": [50, 48], "alt": "Yol kenarında aracın platforma yüklenmesi" },
+    { "file": "panel-platform.webp", "position": [45, 36], "alt": "Çekici platformunda araç tekerleği" }
+  ],
+  "fleet": {
+    "title": "Platformlu çekici",
+    "description": "Aracınızı platforma alıp dört tekeri de yola değmeden taşıyoruz. Aradığınızda aracın modelini, konumunu ve tekerleklerin dönüp dönmediğini belirtmeniz yeterli."
+  },
+  "work": {
+    "illustrative": true,
+    "items": [
+      { "file": "panel-yukleme.webp", "position": [50, 54], "alt": "Yol kenarında çekiciye yüklenen otomobil", "title": "Yolda kalan araç", "text": "Arıza nedeniyle devam edemeyen aracı bulunduğu noktadan alıp servise götürüyoruz." },
+      { "file": "panel-vinc.webp", "position": [50, 65], "alt": "Çekici üzerindeki vinç ve kanca", "title": "Kaza sonrası kurtarma", "text": "Aracın konumuna ve hasarına göre uygun yükleme yöntemini belirliyoruz." },
+      { "file": "panel-platform.webp", "position": [50, 40], "alt": "Platforma alınmış bir otomobilin tekerleği", "title": "Araç nakli", "text": "Teslim noktasını önceden netleştirip aracı platform üzerinde taşıyoruz." }
+    ]
+  }
+}
