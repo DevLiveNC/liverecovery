@@ -26,3 +26,9 @@ http://localhost:8080 adresini açın. Sadece derlemek için `npm run build` yet
 - Gerçek saha fotoğrafları, açıklamaları ve yayımlama izinleri geldikten sonra `work.items` bölümüne ekleyin. Gerekli plakaları ve kişisel bilgileri gizleyin. Tüm kayıtlar gerçek iş olduğunda `work.illustrative` değerini `false` yapın. Üstteki araç temsili olduğundan filo açıklaması ayrıca korunur.
 - `preview: true` ile sayfa indekslenmeme talebi gönderir; bu erişim kısıtlaması değildir. Onaydan sonra yayına alınacak sürümde `false` yapın.
 - Kaynaklar: [Görseller ve işletme bilgileri](GORSELLER.md). Yerel yazı tipleri Barlow Condensed, Space Grotesk ve Manrope’un Türkçe destekli WOFF alt kümeleridir; OFL lisansları `public/fonts/` içindedir.
+
+## Paylaşım kapağı ve sekme ikonları
+
+- Canlı ana sayfanın adresi değişirse `site.json` içindeki `share.url` değerini HTTPS kök adresiyle, sonunda `/` olacak şekilde değiştirin. Canonical, Open Graph ve sosyal görsel bağlantıları bu adresten üretilir.
+- Kapak 1200 × 630 JPEG olmalı. Yeni kapak için `public/assets/` altında yeni bir dosya adı kullanın, `share.image` ve `share.alt` alanlarını güncelleyin; yeni ad, sosyal uygulamaların eski görseli kullanma ihtimalini azaltır.
+- Vitrin ikonları: çok boyutlu `public/favicon.ico`, 32 × 32 `public/favicon-32.png` ve 180 × 180 `public/apple-touch-icon.png`. `npm test` canlı çıktı ve ön izleme ayrımını doğrular. Ön izleme sayfası yayın adresi veya sosyal medya kartı ilan etmez.

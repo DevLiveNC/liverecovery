@@ -1,5 +1,10 @@
 {
   "preview": false,
+  "share": {
+    "url": "https://mujde-recovery.vercel.app/",
+    "image": "mujde-paylasim-v1.jpg",
+    "alt": "Müjde Recovery’nin yeşil çekicisini gösteren 7/24 yol yardım afişi."
+  },
   "brand": "Müjde Recovery",
   "phone": "0533 823 78 04",
   "whatsapp": "0533 823 78 04",
