@@ -32,8 +32,3 @@ http://localhost:8080 adresini açın. Sadece derlemek için `npm run build` yet
 - Canlı ana sayfanın adresi değişirse `site.json` içindeki `share.url` değerini HTTPS kök adresiyle, sonunda `/` olacak şekilde değiştirin. Canonical, Open Graph ve sosyal görsel bağlantıları bu adresten üretilir.
 - Kapak 1200 × 630 JPEG olmalı. Yeni kapak için `public/assets/` altında yeni bir dosya adı kullanın, `share.image` ve `share.alt` alanlarını güncelleyin; yeni ad, sosyal uygulamaların eski görseli kullanma ihtimalini azaltır.
 - Vitrin ikonları: çok boyutlu `public/favicon.ico`, 32 × 32 `public/favicon-32.png` ve 180 × 180 `public/apple-touch-icon.png`. `npm test` canlı çıktı ve ön izleme ayrımını doğrular. Ön izleme sayfası yayın adresi veya sosyal medya kartı ilan etmez.
-
-
-## V3 arayüzü
-
-Masaüstünde arama ve WhatsApp bağlantıları solda, üç fotoğraflı çekici afişi sağdadır. Telefonlarda kalıcı iletişim şeridi görünür. İlk bölümün altında konum ve araç durumu için kısa arama rehberi bulunur.
