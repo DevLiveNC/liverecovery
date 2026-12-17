@@ -19,8 +19,15 @@ test('Statik sayfa, menü ve erişilebilir iletişim bağlantıları', () => {
   const links = [...html.matchAll(/<a [^>]*href="([^"]+)"/g)].map(m=>m[1]);
   assert(links.filter(l => l === tel).length >= 3);
   assert(links.filter(l => l.startsWith(wa + '?text=')).length >= 3);
-  assert(links.every(l => l.startsWith('#') || l.startsWith('./') || l === tel ||
+  assert(links.every(l => l.startsWith('#') || l.startsWith('./') || l === tel || l === 'https://livedevelopment.dev/' ||
     (l.startsWith(wa + '?text=') && new URL(l).searchParams.get('text') === site.message)));
+});
+test('Site imzası footer’ın en altında ve doğru adrese bağlı', () => {
+  const footer = html.match(/<footer id="iletisim">([\s\S]*?)<\/footer>/)?.[1];
+  assert(footer);
+  const credit = '<p class="wrap foot-credit">Bu sayfa <a href="https://livedevelopment.dev/" target="_blank" rel="noopener noreferrer">liveDevelopment</a> tarafından yapılmış ve yönetilmektedir.</p>';
+  assert(footer.trimEnd().endsWith(credit));
+  assert.equal((html.match(/class="wrap foot-credit"/g) || []).length, 1);
 });
 test('Üç bağımsız kadraj ve örnek açıklaması', () => {
   assert.equal(new Set(site.panels.map(p => p.file)).size, 3);

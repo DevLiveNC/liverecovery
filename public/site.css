@@ -96,6 +96,9 @@ h3{font:700 clamp(23px,2vw,31px)/1.15 Space,Arial,sans-serif;letter-spacing:-.04
 figcaption p{max-width:38ch;color:var(--muted);margin-top:9px}
 footer{background:var(--lime)}
 .foot{display:flex;align-items:center;gap:clamp(16px,2.7vw,52px);padding-block:45px}
+.foot-credit{border-top:1px solid #11200633;padding-block:12px 16px;text-align:center;color:#243514;font-size:13px;line-height:1.55}
+.foot-credit a{font-weight:700;text-decoration:underline;text-underline-offset:.18em}
+.foot-credit a:hover{text-decoration-thickness:2px}
 .foot>div{margin-right:auto}
 .foot h2{font-size:clamp(30px,3vw,50px)}
 .foot p{font-size:15px;margin-top:7px}
